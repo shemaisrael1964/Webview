@@ -1,0 +1,100 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ececec;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 14px;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  scroll-behavior: smooth;
+}
+
+.Nome h2 {
+  font-size: 32px;
+  text-align: left;
+  margin-left: 40px;
+  margin-top: 10px;
+  color: #ffffff;
+}
+
+.sem-sublinhado {
+  text-decoration: none;
+  color: inherit;
+}
+
+.sem-sublinhado:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+.Nav h3 {
+  font-size: 20px;
+  text-align: right;
+  margin-right: 40px;
+  margin-top: 15px;
+}
+.Nav h3 a {
+  margin-left: 20px;
+}
+
+.Nav h3 a:first-child {
+  margin-left: 0;
+}
+
+.Nav a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+header {
+  background-color: #224682;
+  width: 100%;
+  padding: 20px 0;
+  font-size: 26px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.texto h2 {
+  font-size: 28px;
+  margin-left: 200px;
+  margin-bottom: 20px;
+  color: #224682;
+}
+
+.texto p {
+  margin: 0 200px 20px 200px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+footer {
+  background-color: #224682;
+  width: 100%;
+  padding: 20px 0 20px; /* mais espaço em cima */
+  text-align: left;
+  margin-top: auto;
+}
+
+footer .rodape {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: flex-start;
+  padding: 0 40px;
+}
+
+footer p {
+  margin: 0;
+  line-height: 1.4;
+  color: white;
+}
